@@ -19,7 +19,7 @@
 }
 @media(prefers-reduced-motion:reduce){.home-hero__paper{transform:rotate(4deg)}}
 .home-hero__print-image{width:100%;aspect-ratio:1.25;background:#a9aaa8;overflow:hidden}
-.home-hero__print-image img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.home-hero__print-image img{width:100%;height:100%;object-fit:cover}
 .home-hero__print-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:8px 5px;font-size:12px;letter-spacing:.04em}
 .home-hero__print-caption strong{font-weight:600}
 .home-hero__edge{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;padding:17px 5%;border-top:1px solid rgba(255,255,255,.18);font-size:9px;font-weight:600;letter-spacing:.2em;color:#aeb0ae}

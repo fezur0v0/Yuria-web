@@ -178,10 +178,6 @@
   aspect-ratio: 1.25;
 }
 
-.picture[data-kind="polaroid"] .imageWindow img {
-  filter: grayscale(1) contrast(1.08);
-}
-
 .paperCaption {
   display: flex;
   align-items: center;
